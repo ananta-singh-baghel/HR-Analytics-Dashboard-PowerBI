@@ -54,4 +54,4 @@ attrition status.
 ## Author
 **Ananta Singh Baghel**
 
-LinkedIn: ( )
+LinkedIn: ( https://lnkd.in/p/dDEAFsiq )
