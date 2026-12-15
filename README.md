@@ -6,7 +6,7 @@ why employees leave an organization. It helps HR teams identify
 high-risk groups and plan retention strategies.
 
 ## Dashboard Preview
-![Dashboard Preview](HR%20ANALYTICS%20Dashboard%20(POWER%20BI).png)
+![Dashboard Preview](HR%20ANALYTICS%20DASHBOARD%20(POWER%20BI).png)
 
 ## Key Metrics
 | Metric | Value |
