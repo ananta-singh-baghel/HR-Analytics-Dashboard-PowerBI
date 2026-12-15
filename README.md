@@ -6,7 +6,7 @@ why employees leave an organization. It helps HR teams identify
 high-risk groups and plan retention strategies.
 
 ## Dashboard Preview
-![Dashboard Preview](HR_Dashboard.png)
+![Dashboard Preview](HR%20Dashboard.png)
 
 ## Key Metrics
 | Metric | Value |
@@ -53,4 +53,5 @@ attrition status.
 
 ## Author
 **Ananta Singh Baghel**
+
 LinkedIn: ( )
